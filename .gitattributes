@@ -1,0 +1,5 @@
+# Explicitly identify source languages for GitHub's repository breakdown.
+*.js linguist-language=JavaScript
+*.py linguist-language=Python
+*.json linguist-language=JSON
+*.md linguist-language=Markdown
