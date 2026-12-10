@@ -7,8 +7,8 @@
   const style = document.createElement('style');
   style.textContent = `
     .intro-character-wrap {
-      height: min(58vh, 540px) !important;
-      width: min(78vw, 760px) !important;
+      height: min(82vh, 860px) !important;
+      width: min(92vw, 900px) !important;
       bottom: 0 !important;
       animation: zakStillArrival 6.8s cubic-bezier(.18,.72,.2,1) both !important;
       filter: drop-shadow(0 22px 42px #000e) !important;
@@ -25,8 +25,8 @@
       z-index:5;
       left:50%;
       top:16%;
-      width:min(28vw,260px);
-      max-height:48vh;
+      width:min(62vw,720px);
+      max-height:72vh;
       height:auto;
       object-fit:contain;
       transform:translateX(-50%);
@@ -53,8 +53,8 @@
       100% { opacity:0; transform:translateX(-50%) scale(1.2); filter:blur(6px); }
     }
     @media(max-width:760px) {
-      .intro-character-wrap { height:min(54vh,500px) !important; width:90vw !important; }
-      .intro-glitch-gif { width:min(62vw,240px); top:23%; max-height:42vh; }
+      .intro-character-wrap { height:min(72vh,700px) !important; width:96vw !important; }
+      .intro-glitch-gif { width:88vw; top:23%; max-height:58vh; }
     }
   `;
   document.head.appendChild(style);
