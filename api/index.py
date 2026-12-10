@@ -12,7 +12,6 @@ PAGE = """<!doctype html>
 <body>
   <noscript>This experience needs JavaScript enabled.</noscript>
   <script src="/app.js" defer></script>
-  <script src="/intro.js" defer></script>
 </body>
 </html>
 """
