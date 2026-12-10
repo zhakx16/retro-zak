@@ -1,5 +1,5 @@
 (() => {
-const css = \`
+const css = `
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#10091a;color:#f8efff;font-family:Arial,Helvetica,sans-serif}body{user-select:none}
 :root{--violet:#b78aff;--pink:#f4a8ee;--deep:#11091c;--muted:#c1aed0;--lime:#d9ff9b}
 .room{position:relative;width:100vw;height:100svh;min-height:500px;overflow:hidden;background:radial-gradient(ellipse at 54% 42%,#5b3474 0,#29183c 32%,#100a19 72%);isolation:isolate}
@@ -21,7 +21,7 @@ const css = \`
 @keyframes turnon{from{opacity:.1;filter:blur(3px);transform:scale(.98)}to{opacity:1;filter:none;transform:scale(1)}}@keyframes tray{0%{transform:translateY(0)}50%{transform:translateY(13px)}100%{transform:translateY(0)}}
 @media(max-width:760px){.room{min-height:500px}.television{left:4%;top:17%;width:72%;height:48%;padding:2%}.console-unit{right:3%;top:61%;width:24%;height:13%}.disc-tray{right:1%;top:76%;width:29%}.cd{width:28%}.insert-hint{right:1%;width:29%;font-size:7px}.controller{left:26%;width:46%;height:17%;bottom:-2%}.hand.left{left:14%;width:22%}.hand.right{right:14%;width:22%}.knee{width:34%;height:20%}.poster.one{left:2%;width:16%}.poster.two{left:22%;width:13%}.poster.three{right:1%;width:17%}.shelf{width:27%}.room-title{font-size:8px}.tv-copy p{font-size:10px}.tv-brand{font-size:7px}}
 @media(max-height:620px) and (min-width:761px){.television{top:10%;height:57%}.console-unit{top:58%}.disc-tray{top:76%}.controller{height:17%}}
-\`;
+`;
 const pages = {
 home:['WELCOME TO ZAKVISION','HELLO, I’M <span>ZAK.</span>','A developer, chess player, basketball player, and collector of beautiful distractions. A human trying to find the meaning of the game while still learning the controls.','INSERT A CD TO EXPLORE'],
 about:['DISC 01 / CHARACTER FILE','THE PLAYER <span>BEHIND THE SCREEN.</span>','I build things with code, think in too many directions, and find stories in films, books, music, and ordinary life. Part curiosity, part chaos. Still under development.','DEVELOPER · CHESS PLAYER · FILM ENJOYER'],
@@ -30,7 +30,7 @@ library:['DISC 03 / THE ARCHIVE','READING <span>ROOM.</span>','The shelves are b
 links:['DISC 04 / OUTSIDE SIGNAL','FIND ME <span>ELSEWHERE.</span>','<a href="https://github.com/zhakx16" target="_blank">GITHUB ↗</a>　<a href="https://open.spotify.com/user/31lxj7la6lrcjqymdm2g3teqzi4a" target="_blank">SPOTIFY ↗</a>　<a href="https://linktr.ee/zaklord" target="_blank">LINKTREE ↗</a><br><a href="https://passportdex.com/zakk" target="_blank">PASSPORTDEX ↗</a>　<a href="https://instagram.com/elf_zak" target="_blank">INSTAGRAM ↗</a>','THANKS FOR TUNING IN']
 };
 document.head.insertAdjacentHTML('beforeend','<style>'+css+'</style>');
-document.body.innerHTML = \`
+document.body.innerHTML = `
 <main class="room">
 <div class="wall"></div><div class="poster one" data-label="EVANGELION"></div><div class="poster two" data-label="CINEMA / 1999"></div><div class="poster three" data-label="MANGA ARCHIVE"></div>
 <div class="books"><i class="book"></i><i class="book"></i><i class="book"></i><i class="book"></i></div><div class="lamp"></div><div class="shelf"></div>
@@ -48,7 +48,7 @@ document.body.innerHTML = \`
 <div class="knee left"></div><div class="knee right"></div><div class="hand left"></div><div class="hand right"></div>
 <div class="controller"><div class="grip left"></div><div class="grip right"></div><div class="pad"><div class="dpad"></div><div class="stick left"></div><div class="stick right"></div><div class="buttons"><i></i><i></i><i></i><i></i></div></div></div>
 <div class="room-title">ZAK LORD’S ROOM · PLAYER 001</div><div class="toast" id="toast">DISC INSERTED</div>
-</main>\`;
+</main>`;
 const screen=document.getElementById('tv-screen'), consoleUnit=document.getElementById('console'), toast=document.getElementById('toast');
 let activeGhost=null, pointerId=null;
 function render(key){
