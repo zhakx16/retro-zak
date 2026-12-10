@@ -13,13 +13,15 @@ Created by **Zakaria Filali (Zak Lord)** — Fès, Morocco.
 ## The Experience
 
 - **First-person room** — posters, bookshelf, lamp, TV stand, rug, and console,
-  rendered entirely with CSS/DOM in a deep violet palette
+  rendered entirely with CSS/DOM. Flat 2D shapes in a warm, lived-in palette
+  (wood floor, cream walls, sunset window, ticking wall clock, plant, string
+  lights) — no longer all-purple
 - **Insert a disc** — drag a CD onto the console slot (or click the tray/eject),
   the slot lights up and the TV turns on with a CRT warm-up effect
 - **The TV is a portal** — a built-in diary browser, a video playlist
   (YouTube embeds with thumbnails), and links out to the wider Zak Lord world
-- **Interactive snacks** — click the **Z Cola** can or the fries carton for
-  drinking/eating sounds, synthesized live with the Web Audio API
+- **Interactive snacks (on your left)** — click the **Z Cola** can or the fries
+  carton for drinking/eating sounds, synthesized live with the Web Audio API
 - **Hands, knees, controller** — dimensional first-person elements framing the scene
 - **Responsive** — a dedicated phone layout for small screens and short viewports
 
@@ -35,6 +37,7 @@ Created by **Zakaria Filali (Zak Lord)** — Fès, Morocco.
 | `intro.js` | Legacy intro/glitch animation (kept from earlier versions) |
 | `assets/` | Character and glitch artwork (`.webp`, `.gif`) |
 | `1782746015333.png` | Source artwork |
+| `ASSETS.md` | Stocked inventory of every image in the repo (size, dimensions, usage, status) |
 
 `.gitattributes` marks the source languages for GitHub's repository breakdown.
 

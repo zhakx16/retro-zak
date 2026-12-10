@@ -106,10 +106,72 @@ const channelCss = `
 @media(max-width:760px){.video-shell{padding:4% 0}.video-heading{margin-bottom:3%}.video-caption{padding-top:3%}}
 @media(max-width:760px){.channel-ui{padding:0 4%}.channel-hero{padding:9% 1% 6%}.channel-actions{padding:7% 0}.channel-button{padding:8px 9px}}
 `;
-document.head.insertAdjacentHTML('beforeend','<style>'+css+channelCss+'</style>');
+/* Flat 2D, lived-in room: warm realistic palette, snacks on the left */
+const roomCss = `
+.room{background:#2e2620}
+.wall{background:linear-gradient(180deg,#d8c09c 0%,#c9ab7f 55%,#a9855f 100%);box-shadow:inset 0 -14px 0 #8a6a4a,inset 0 -40px 60px #0003}
+.wall:before{background:repeating-linear-gradient(90deg,transparent 0 19.8%,#00000014 20% 20.12%),radial-gradient(circle at 30% 32%,#ffdfae30,transparent 46%)}
+.floor{background-color:#77552f;background-image:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.28)),repeating-linear-gradient(90deg,#7d5734 0 52px,#684628 52px 54px);transform:none;box-shadow:inset 0 10px 18px #0007}
+.rug{background:#9d4a3a;border-color:#7e392d;box-shadow:inset 0 0 0 6px #c96f4a30,inset 0 0 0 12px #e0b1841f,1px 2px 0 #0005}
+.poster{border-color:#4a3524;box-shadow:2px 3px 0 #0006;transform:none}
+.poster.one{background:linear-gradient(180deg,#31555e 0 52%,#d97757 52% 76%,#28352e 76%)}
+.poster.three{background:linear-gradient(180deg,#c9a227 0 45%,#8a3324 45% 78%,#31402c 78%)}
+.shelf{background:#6e4c2c;box-shadow:0 3px 0 #4c331d}
+.book{transform:none;box-shadow:1px 0 0 #0006}
+.book:nth-child(1){background:#8c3b2e}
+.book:nth-child(2){background:#2f5d5a;height:80%}
+.book:nth-child(3){background:#c9a227}
+.book:nth-child(4){background:#5d7038;height:85%}
+.lamp:before{background:#5d4630}
+.lamp:after{background:radial-gradient(circle,#fff3d0,#ffca7a 55%,#b97e3c);box-shadow:0 0 16px #ffca7a55}
+.string-lights{position:absolute;top:0;left:0;right:0;height:20px;z-index:1;pointer-events:none;opacity:.95;animation:bulbGlow 3.2s ease-in-out infinite alternate}
+.string-lights:before{content:"";position:absolute;top:3px;left:0;right:0;height:2px;background:#3a2f28}
+.string-lights:after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,#ffd9a0 0 3px,transparent 4px);background-size:48px 20px;background-repeat:repeat-x;background-position:6px 12px}
+@keyframes bulbGlow{from{opacity:.75}to{opacity:1}}
+.window{position:absolute;right:19%;top:4%;width:13%;height:21%;z-index:1;border:6px solid #5d4630;background:linear-gradient(180deg,#f2c185 0%,#e08a5f 52%,#6e5a52 78%,#4a4238 100%);box-shadow:2px 3px 0 #0005}
+.window:before{content:"";position:absolute;top:0;bottom:0;left:50%;width:5px;margin-left:-2px;background:#5d4630}
+.window:after{content:"";position:absolute;left:0;right:0;top:48%;height:5px;background:#5d4630}
+.window .sun{position:absolute;left:16%;top:14%;width:22%;aspect-ratio:1;border-radius:50%;background:#ffe9b8}
+.clock{position:absolute;left:46.5%;top:3.5%;width:5%;min-width:34px;aspect-ratio:1;z-index:1;border-radius:50%;background:#f3ead8;border:5px solid #4a3826;box-shadow:2px 2px 0 #0005}
+.clock:before{content:"";position:absolute;left:50%;bottom:50%;width:4px;height:26%;margin-left:-2px;background:#3a2f28;transform-origin:50% 100%;transform:rotate(305deg)}
+.clock:after{content:"";position:absolute;left:50%;bottom:50%;width:3px;height:36%;margin-left:-1px;background:#3a2f28;transform-origin:50% 100%;transform:rotate(58deg)}
+.clock i{position:absolute;left:50%;bottom:50%;width:2px;height:42%;margin-left:-1px;background:#b03a2a;transform-origin:50% 100%;animation:clockTick 60s linear infinite}
+@keyframes clockTick{to{transform:rotate(360deg)}}
+.plant{position:absolute;right:2.5%;bottom:3%;width:6.5%;height:17%;min-width:44px;z-index:2;pointer-events:none}
+.plant .pot{position:absolute;left:18%;right:18%;bottom:0;height:34%;background:#a4573f;border-radius:4px 4px 8px 8px;box-shadow:inset 0 4px 0 #7e3f2c}
+.plant .leaf{position:absolute;bottom:28%;left:50%;width:34%;height:58%;margin-left:-17%;border-radius:60% 60% 8px 8px;background:#5d8a52;transform-origin:50% 100%;animation:plantSway 5s ease-in-out infinite alternate}
+.plant .leaf.b{background:#4f7d4a;transform:rotate(-28deg);animation-delay:-1.5s}
+.plant .leaf.c{background:#6da35c;transform:rotate(26deg);animation-delay:-3s}
+@keyframes plantSway{from{rotate:-2deg}to{rotate:2.5deg}}
+.tv-stand{background:#5d4630;border-top-color:#7d5f3d;box-shadow:0 3px 0 #3c2b19}
+.television{background:#403c38;border-color:#211d1a;border-radius:12px;transform:none;box-shadow:3px 5px 0 #0006}
+.tv-screen{background:radial-gradient(ellipse at 50% 44%,#2e2a24,#171310 82%)}
+.tv-copy h1 span{color:#e08a4c}
+.console-unit{background:#8f8b92;border-radius:8px;transform:none;box-shadow:2px 3px 0 #0006}
+.cd{box-shadow:1px 2px 0 #0007}
+.controller{filter:none}
+.pad{background:linear-gradient(180deg,#8a847c,#6f6a72)}
+.knee{background:linear-gradient(180deg,#47626f,#2f4753);box-shadow:inset 0 5px 10px #ffffff22;filter:none}
+.hand{filter:none}
+.snack-set{left:3.5%;right:auto;bottom:2%;filter:drop-shadow(0 3px 4px #0008)}
+.snack-table{background:#6e4c2c;border-color:#8a6a44;border-radius:10px}
+.room-title{top:2.5%;bottom:auto;left:3%;color:#5d4630;text-shadow:none}
+.toast{background:#3a2c1eec;border-color:#a8825f;color:#f3e5cf}
+.eject{background:#3a2c1e;border-color:#8a6a44;color:#f3e5cf}
+.channel-ui{background:#241d18;scrollbar-color:#8a6a44 #241d18}
+.channel-avatar{background:#8c3b2e;border-color:#e0b184;box-shadow:none}
+@media(max-width:760px){
+.snack-set{left:2%;right:auto;bottom:2%;width:27%;height:20%}
+.window{right:17%;width:16%;height:17%;border-width:4px}
+.clock{left:44%;width:9%;min-width:30px}
+.plant{right:2%;bottom:2%;width:10%;height:13%}
+.room-title{top:2%;left:2%}
+}
+`;
+document.head.insertAdjacentHTML('beforeend','<style>'+css+channelCss+roomCss+'</style>');
 document.body.innerHTML = `
 <main class="room">
-<div class="wall"></div><div class="poster one" data-label="EVANGELION"></div><div class="poster three" data-label="MANGA ARCHIVE"></div>
+<div class="wall"></div><div class="string-lights"></div><div class="window"><i class="sun"></i></div><div class="clock"><i></i></div><div class="poster one" data-label="EVANGELION"></div><div class="poster three" data-label="MANGA ARCHIVE"></div><div class="plant"><i class="leaf a"></i><i class="leaf b"></i><i class="leaf c"></i><div class="pot"></div></div>
 <div class="books"><i class="book"></i><i class="book"></i><i class="book"></i><i class="book"></i></div><div class="lamp"></div><div class="shelf"></div>
 <div class="floor"></div><div class="rug"></div><div class="tv-stand"><i class="stand-leg left"></i><i class="stand-leg right"></i></div>
 <section class="television"><div class="tv-bezel"><div class="tv-screen" id="tv-screen"></div></div><div class="tv-brand">SONY · TRINITRON</div><i class="tv-led"></i></section>
