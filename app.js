@@ -52,6 +52,38 @@ const css = `
 .poster.one,.poster.three{height:13%}
 }
 @media(max-height:620px) and (min-width:761px){.television{top:10%;height:57%}.console-unit{top:58%}.disc-tray{top:76%}.controller{height:17%}}
+
+/* richer lived-in room palette + dimensional first-person hands */
+.room{background:radial-gradient(ellipse at 52% 37%,#8b5a88 0,#583b68 24%,#30243f 49%,#100d19 82%)}
+.wall{background:linear-gradient(90deg,#241b2b 0%,#4c344d 22%,#3d3850 48%,#55404b 76%,#211b2b 100%)}
+.wall:before{background:repeating-linear-gradient(90deg,transparent 0 19.8%,#f5d7ff09 20% 20.1%),radial-gradient(ellipse at 51% 46%,#f5b9d52b,transparent 54%),linear-gradient(180deg,#ffcf9d10,transparent 45%,#08050d55)}
+.floor{background:linear-gradient(180deg,#59445c 0%,#3b2a43 32%,#21182b 78%,#120e19 100%)}
+.rug{background:repeating-linear-gradient(0deg,#704b69 0 2px,#3d2948 2px 6px);border-color:#b17da4;box-shadow:0 8px 22px #000b, inset 0 0 30px #d7a0d022}
+.poster{border-color:#49354d;background:linear-gradient(145deg,#171321,#a45e7b 48%,#29213b);box-shadow:0 10px 20px #0009,0 0 20px #d99ac522}
+.poster.three{background:linear-gradient(140deg,#1c1728,#63818a,#34233e)}
+.shelf{background:linear-gradient(#9a718b,#39283f);box-shadow:0 12px 22px #000a,0 2px 8px #e5b3d633}
+.lamp{filter:drop-shadow(0 0 22px #ffbd8c99)}
+.lamp:after{background:radial-gradient(ellipse,#fff0cb,#f5a7a2 55%,#70415e);box-shadow:0 0 30px #ffb58b}
+.television{background:linear-gradient(145deg,#a48a9e,#30283b 22%,#0d0912 75%);border-color:#c4a6bb;box-shadow:0 30px 55px #000b,0 0 45px #e5a5cb2a,inset 0 2px 3px #fff5}
+.tv-bezel{background:linear-gradient(145deg,#0b0710,#39273d);border-color:#9a789b}
+.console-unit{background:linear-gradient(145deg,#e0d4d2,#91818e 18%,#504251 65%,#211924);box-shadow:0 22px 30px #000b,inset 0 2px 3px #fff9}
+.console-top{background:linear-gradient(145deg,#f0e3e2,#a59aa5 55%,#514655)}
+.console-front{background:linear-gradient(#948494,#39313f)}
+.controller .pad{background:linear-gradient(145deg,#d2c6d4,#74687e 28%,#292333 78%);border-color:#d1c0d2;box-shadow:inset 0 4px 8px #fff9,inset 0 -9px 12px #0009}
+.controller .grip{background:linear-gradient(120deg,#b8a6ba,#51475c 65%,#282130);border-color:#c6b5ca}
+.hand{z-index:11;width:20%;height:23%;bottom:-4%;border-radius:46% 45% 23% 24%;background:
+ radial-gradient(ellipse at 43% 17%,#f3c3a5 0 8%,transparent 28%),
+ radial-gradient(ellipse at 70% 38%,#d7a087 0 12%,transparent 33%),
+ radial-gradient(ellipse at 27% 58%,#bc806a 0 18%,transparent 42%),
+ linear-gradient(112deg,#744637 0%,#bd8069 23%,#e0a58b 47%,#a96e5b 74%,#54352f 100%);
+ border:1px solid #e7b49a66;
+ box-shadow:inset 8px 5px 13px #f8c6a455,inset -8px -8px 14px #38202c77,0 -8px 22px #0007;
+}
+.hand.left{left:21%;transform:rotate(22deg)}
+.hand.right{right:21%;transform:rotate(-22deg)}
+.hand:before{content:"";position:absolute;top:9%;left:34%;width:23%;height:46%;border-radius:48% 48% 42% 42%;background:linear-gradient(90deg,#9a6252,#e6ad91 42%,#a76e5b);box-shadow:inset 2px 1px 4px #ffdbc255,0 2px 3px #4a2b30;transform:rotate(-7deg)}
+.hand:after{content:"";position:absolute;top:24%;left:58%;width:19%;height:36%;border-radius:50%;background:linear-gradient(90deg,#8b574a,#d99c81 48%,#78483e);box-shadow:inset 2px 1px 4px #ffdbc244;transform:rotate(22deg)}
+.knee{background:radial-gradient(ellipse at 50% 5%,#68506a,#35263e 66%,#17111e);box-shadow:inset 0 7px 15px #b78ba322;filter:drop-shadow(0 -8px 14px #0009)}
 `;
 const pages = {
 home:['WELCOME TO ZAKVISION','HELLO, I’M <span>ZAK.</span>','A developer, chess player, basketball player, and collector of beautiful distractions. A human trying to find the meaning of the game while still learning the controls.','INSERT A CD TO EXPLORE'],
