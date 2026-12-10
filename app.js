@@ -28,7 +28,7 @@ about:['DISC 01 / CHARACTER FILE','THE PLAYER <span>BEHIND THE SCREEN.</span>','
 quests:['DISC 02 / ACTIVE QUESTS','IN THE <span>MAKING.</span>','Digital experiments. Little worlds. Creative projects. Linux, Rust, web development, chess, basketball, and a suspicious number of unfinished ideas.','MAIN QUEST: MAKE SOMETHING THAT MATTERS'],
 library:['DISC 03 / THE ARCHIVE','READING <span>ROOM.</span>','The shelves are being arranged. Philosophy, fiction, comics, films, notes, and other things that make the world feel a little stranger.','LOCKED & UNDER CONSTRUCTION'],
 links:['DISC 04 / OUTSIDE SIGNAL','FIND ME <span>ELSEWHERE.</span>','<a href="https://github.com/zhakx16" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>　<a href="https://open.spotify.com/user/31lxj7la6lrcjqymdm2g3teqzi4a" target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>　<a href="https://linktr.ee/zaklord" target="_blank" rel="noopener noreferrer">LINKTREE ↗</a><br><a href="https://passportdex.com/zakk" target="_blank" rel="noopener noreferrer">PASSPORTDEX ↗</a>　<a href="https://instagram.com/elf_zak" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>','THANKS FOR TUNING IN'],
-letterboxd:['DISC 05 / FILM DIARY','MY <span>LETTERBOXD.</span>','A little record of the films I watch, the stories that stay, and the ones I cannot stop thinking about. <a href="https://letterboxd.com/zak_lord/diary/" target="_blank" rel="noopener noreferrer">OPEN MY FILM DIARY ↗</a>','LETTERBOXD · ZAK_LORD']
+youtube:['DISC 05 / FILM DIARY','MY <span>YOUTUBE.</span>','A little record of the films I watch, the stories that stay, and the ones I cannot stop thinking about. <a href="https://youtube.com/zak_lord/diary/" target="_blank" rel="noopener noreferrer">OPEN MY FILM DIARY ↗</a>','YOUTUBE · ZAK_LORD']
 };
 document.head.insertAdjacentHTML('beforeend','<style>'+css+'</style>');
 document.body.innerHTML = `
@@ -43,7 +43,7 @@ document.body.innerHTML = `
 <div class="cd" data-disc="about" data-name="ABOUT" role="button" aria-label="Hold and insert About CD"></div>
 <div class="cd" data-disc="quests" data-name="QUESTS" role="button" aria-label="Hold and insert Quests CD"></div>
 <div class="cd" data-disc="library" data-name="LIBRARY" role="button" aria-label="Hold and insert Library CD"></div>
-<div class="cd" data-disc="links" data-name="LINKS" role="button" aria-label="Hold and insert Links CD"></div>\n<div class="cd" data-disc="letterboxd" data-name="FILMS" role="button" aria-label="Hold and insert Letterboxd CD"></div>
+<div class="cd" data-disc="links" data-name="LINKS" role="button" aria-label="Hold and insert Links CD"></div>\n<div class="cd" data-disc="youtube" data-name="FILMS" role="button" aria-label="Hold and insert YouTube CD"></div>
 </div>
 <div class="insert-hint">HOLD A CD · DRAG IT TO THE CONSOLE</div>
 <div class="knee left"></div><div class="knee right"></div><div class="hand left"></div><div class="hand right"></div>
@@ -54,8 +54,8 @@ const screen=document.getElementById('tv-screen'), consoleUnit=document.getEleme
 let activeGhost=null, pointerId=null;
 function render(key){
 const p=pages[key];
-if(key==='letterboxd'){
-screen.innerHTML='<div class="diary-browser"><div class="diary-bar"><span class="diary-light"></span><span class="diary-address">letterboxd.com/zak_lord/diary/</span><span class="diary-live">LIVE VIEW</span></div><iframe class="diary-frame" title="Zak Lord Letterboxd diary" src="https://letterboxd.com/zak_lord/diary/" loading="eager" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe><div class="diary-fallback">If Letterboxd blocks the embedded view, <a href="https://letterboxd.com/zak_lord/diary/" target="_blank" rel="noopener noreferrer">open the diary in a new tab ↗</a>.</div></div>';
+if(key==='youtube'){
+screen.innerHTML='<div class="diary-browser"><div class="diary-bar"><span class="diary-light"></span><span class="diary-address">youtube.com/zak_lord/diary/</span><span class="diary-live">LIVE VIEW</span></div><iframe class="diary-frame" title="Zak Lord YouTube diary" src="https://youtube.com/zak_lord/diary/" loading="eager" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe><div class="diary-fallback">If YouTube blocks the embedded view, <a href="https://youtube.com/zak_lord/diary/" target="_blank" rel="noopener noreferrer">open the diary in a new tab ↗</a>.</div></div>';
 }else{
 screen.innerHTML='<div class="tv-copy"><div class="eyebrow">'+p[0]+'</div><h1>'+p[1]+'</h1><p>'+p[2]+'</p><div class="small">'+p[3]+'</div></div>';
 }
