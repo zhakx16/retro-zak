@@ -1,32 +1,80 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#170d2b"><meta name="description" content="Zak Lord — developer, chess player, storyteller and collector of beautiful distractions.">
-<title>Zak Lord — Press Start</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10091d">
+<meta name="description" content="Zak Lord — a tiny universe on a purple CRT television.">
+<title>ZAK LORD — INSERT DISC</title>
 <style>
-:root{--bg:#10091d;--panel:#1b1030;--panel2:#24143d;--ink:#f4eaff;--muted:#b9a6d2;--violet:#a879ff;--pink:#f3a7ef;--line:#51356f;--lime:#d7ff9b}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#49236b 0,transparent 55%),var(--bg);color:var(--ink);font-family:'Space Grotesk',sans-serif;min-height:100vh}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}.mono{font-family:'DM Mono',monospace}.shell{max-width:1120px;margin:auto;padding:24px}.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:10px 0 18px;font:12px 'DM Mono';color:var(--muted);letter-spacing:.12em}.logo{color:var(--pink);font-weight:500}.status{display:flex;gap:9px;align-items:center}.dot{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 12px var(--lime)}.hero{min-height:570px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px;padding:65px 0 55px}.eyebrow{font:12px 'DM Mono';letter-spacing:.18em;color:var(--pink);text-transform:uppercase}.hero h1{font-size:clamp(56px,9vw,112px);line-height:.88;letter-spacing:-.085em;margin:22px 0}.hero h1 span{color:var(--violet)}.intro{font-size:18px;line-height:1.65;color:#d7c8e8;max-width:550px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{border:1px solid var(--violet);padding:13px 18px;border-radius:5px;background:var(--violet);color:#190d29;font:12px 'DM Mono';letter-spacing:.08em;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 25px #a879ff44}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.console-wrap{position:relative;display:grid;place-items:center}.orb{position:absolute;width:310px;height:310px;border-radius:50%;background:radial-gradient(circle,#9c5ce855,transparent 68%);filter:blur(10px)}.console{position:relative;width:min(100%,360px);aspect-ratio:1.08;background:linear-gradient(145deg,#382251,#160d25 70%);border:1px solid #8057a5;border-radius:24px;padding:22px;box-shadow:0 30px 90px #0009,inset 0 1px #ffffff22;transform:rotate(2deg)}.screen{height:65%;background:#0b0712;border:8px solid #51356f;border-radius:12px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;box-shadow:inset 0 0 35px #a879ff22}.screen small{font:10px 'DM Mono';color:var(--pink);letter-spacing:.2em}.screen strong{font-size:40px;letter-spacing:-.08em;margin:8px}.screen em{font:10px 'DM Mono';color:var(--lime);font-style:normal}.controls{display:flex;justify-content:space-between;align-items:center;padding:17px 12px 0}.cross{width:56px;height:56px;position:relative}.cross:before,.cross:after{content:'';position:absolute;background:#a88abf;border-radius:3px}.cross:before{width:56px;height:18px;top:19px}.cross:after{height:56px;width:18px;left:19px}.buttons{display:flex;gap:13px;transform:rotate(-20deg)}.buttons i{width:27px;height:27px;border-radius:50%;background:linear-gradient(145deg,#f3a7ef,#9652ca);box-shadow:0 4px #5b327d}.scroll-note{font:10px 'DM Mono';color:var(--muted);margin-top:25px}.section{padding:50px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:24px}.section h2{font-size:clamp(30px,5vw,48px);letter-spacing:-.06em;margin:8px 0}.section-head p{font:11px 'DM Mono';color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{background:linear-gradient(145deg,#24143d,#170e27);border:1px solid var(--line);border-radius:10px;padding:22px;min-height:170px;transition:.2s}.tile:hover{border-color:var(--violet);transform:translateY(-4px)}.tile .num{font:11px 'DM Mono';color:var(--pink)}.tile h3{font-size:21px;margin:24px 0 8px}.tile p{color:var(--muted);line-height:1.55;font-size:14px;margin:0}.wide{grid-column:span 2}.shelf{border:1px solid var(--line);border-radius:10px;background:#170e27;padding:24px;display:flex;gap:10px;align-items:end;min-height:160px}.book{width:45px;height:104px;border-radius:4px 4px 2px 2px;background:linear-gradient(90deg,#543477,#9a6ac1);box-shadow:3px 4px #090511;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font:10px 'DM Mono';color:#f7eaff}.book:nth-child(2){height:125px;background:linear-gradient(90deg,#38204e,#d18bcf)}.book:nth-child(3){height:92px;background:linear-gradient(90deg,#43305e,#9476c8)}.book:nth-child(4){height:115px;background:linear-gradient(90deg,#59305d,#d18bb9)}.shelf-copy{margin-left:auto;max-width:330px;padding:8px 0 10px}.shelf-copy h3{margin:0 0 8px;font-size:20px}.shelf-copy p{color:var(--muted);font-size:13px;line-height:1.5;margin:0}.links{display:flex;flex-wrap:wrap;gap:10px}.link{border:1px solid var(--line);padding:14px 16px;border-radius:6px;font:12px 'DM Mono';color:#e9dafa}.link:hover{background:var(--panel2);border-color:var(--pink)}footer{border-top:1px solid var(--line);padding:24px 0 38px;display:flex;justify-content:space-between;color:var(--muted);font:10px 'DM Mono';letter-spacing:.08em}.cursor{display:inline-block;width:8px;height:17px;background:var(--pink);vertical-align:-3px;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}@media(max-width:760px){.hero{grid-template-columns:1fr;gap:35px;padding:55px 0}.console{max-width:320px}.grid{grid-template-columns:1fr}.wide{grid-column:auto}.section-head{display:block}.section-head p{margin-top:8px}.shelf{align-items:center;flex-wrap:wrap}.shelf-copy{margin:10px 0 0;max-width:none;width:100%}.top{font-size:10px}.shell{padding:18px}}
-</style></head>
-<body><main class="shell">
-<header class="top"><a class="logo" href="#">Z/L&nbsp; — &nbsp;SYSTEM 001</a><div class="status"><span class="dot"></span> ONLINE / FÈS, MA</div><span>EST. 2007</span></header>
-<section class="hero"><div><div class="eyebrow">PLAYER ONE · DEVELOPER · HUMAN(?)</div><h1>HELLO,<br>I’M <span>ZAK.</span></h1><p class="intro">A developer, chess player, basketball enjoyer, and professional collector of side quests. I make things, question things, and occasionally remember to finish things.<br><span style="color:var(--pink)">Currently trying to figure out the game.</span></p><div class="actions"><a class="btn" href="#about">PRESS START ↘</a><a class="btn ghost" href="#links">FIND ME ELSEWHERE</a></div><div class="scroll-note">SCROLL TO EXPLORE <span class="cursor"></span></div></div>
-<div class="console-wrap"><div class="orb"></div><div class="console"><div class="screen"><small>WELCOME PLAYER</small><strong>ZAK LORD</strong><em>INSERT CURIOSITY TO CONTINUE</em></div><div class="controls"><div class="cross"></div><div class="buttons"><i></i><i></i></div></div></div></div></section>
-<section class="section" id="about"><div class="section-head"><div><div class="eyebrow">01 / CHARACTER SELECT</div><h2>A little about me.</h2></div><p>NO FINAL FORM FOUND</p></div><div class="grid">
-<article class="tile"><div class="num">CLASS_01</div><h3>Builder</h3><p>I like turning ideas into working things — websites, experiments, little digital worlds and questionable late-night projects.</p></article>
-<article class="tile"><div class="num">CLASS_02</div><h3>Strategist</h3><p>Chess taught me that every move has a consequence. Basketball taught me that sometimes you just have to take the shot.</p></article>
-<article class="tile"><div class="num">CLASS_03</div><h3>Observer</h3><p>Movies, books, music and stories. I collect perspectives like other people collect tabs they swear they'll read later.</p></article>
-</div></section>
-<section class="section"><div class="section-head"><div><div class="eyebrow">02 / INVENTORY</div><h2>Things I keep close.</h2></div><p>LOOT ACQUIRED OVER TIME</p></div><div class="grid"><article class="tile wide"><div class="num">CURRENT QUEST</div><h3>Make something worth remembering.</h3><p>Code, creative work, ideas, and experiments. This space is a living logbook — the next chapter is still loading.</p></article><article class="tile"><div class="num">SIDE QUESTS</div><h3>Always learning.</h3><p>Linux · Rust · Web · Chess · Film · Design</p></article></div></section>
-<section class="section"><div class="section-head"><div><div class="eyebrow">03 / THE LIBRARY</div><h2>Reading room.</h2></div><p>ACCESS LEVEL: LOCKED</p></div><div class="shelf"><div class="book">PHILOSOPHY</div><div class="book">FICTION</div><div class="book">COMICS</div><div class="book">NOTES</div><div class="shelf-copy"><h3>Locked & under construction.</h3><p>The shelves are being arranged. Come back when the archive is ready.</p></div></div></section>
-<section class="section" id="links"><div class="section-head"><div><div class="eyebrow">04 / TRANSMISSION</div><h2>Find me out there.</h2></div><p>OPEN CHANNELS</p></div><div class="links">
-<a class="link" href="https://github.com/zhakx16" target="_blank" rel="noreferrer">GITHUB ↗</a>
-<a class="link" href="https://open.spotify.com/user/31lxj7la6lrcjqymdm2g3teqzi4a" target="_blank" rel="noreferrer">SPOTIFY ↗</a>
-<a class="link" href="https://linktr.ee/zaklord" target="_blank" rel="noreferrer">LINKTREE ↗</a>
-<a class="link" href="https://passportdex.com/zakk" target="_blank" rel="noreferrer">PASSPORTDEX ↗</a>
-<a class="link" href="https://instagram.com/elf_zak" target="_blank" rel="noreferrer">INSTAGRAM ↗</a>
-</div></section>
-<footer><span>© 2026 ZAK LORD</span><span>BUILT WITH CURIOSITY & TOO MUCH CAFFEINE</span><span>END OF LEVEL.</span></footer>
-</main></body></html>
+:root{color-scheme:dark;--ink:#f8edff;--muted:#bba7d0;--purple:#a77aff;--pink:#f4a6ee;--lime:#d9ff9d;--deep:#10091d;--glass:#160d25}
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden}body{background:radial-gradient(ellipse at 50% 32%,#45245f 0,#211333 37%,#0c0713 78%);color:var(--ink);font-family:Arial,Helvetica,sans-serif;user-select:none}
+input{position:fixed;opacity:0;pointer-events:none}
+.room{height:100svh;min-height:480px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2vh 3vw 1vh;position:relative;isolation:isolate}
+.room:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#08050e99,transparent 22%,transparent 78%,#08050e99),radial-gradient(ellipse at 50% 100%,#8c54bc22,transparent 50%);z-index:-2}
+.room:after{content:"";position:absolute;left:0;right:0;bottom:0;height:18%;background:linear-gradient(#130b20,#09060e);border-top:1px solid #68448b55;z-index:-1;transform:perspective(300px) rotateX(3deg);transform-origin:bottom}
+.brand{position:absolute;top:3.2vh;left:4vw;font:11px/1.4 monospace;letter-spacing:.2em;color:#d9c1ef}.brand b{color:var(--pink);font-weight:400}
+.hint{position:absolute;top:3.2vh;right:4vw;font:10px monospace;letter-spacing:.15em;color:#a98dbd;text-align:right}
+.tv{width:min(78vw,900px);height:min(61vh,560px);min-height:310px;position:relative;background:linear-gradient(145deg,#4a3261,#21152e 35%,#110b19 78%);border:2px solid #8664a0;border-radius:30px 30px 38px 38px;padding:clamp(14px,2vw,27px);box-shadow:0 35px 90px #000b,0 0 65px #b47bff20,inset 0 2px 3px #fff3;transform:perspective(1200px) rotateX(-1deg)}
+.tv:before{content:"";position:absolute;inset:7px;border:1px solid #ffffff13;border-radius:24px 24px 32px 32px;pointer-events:none}
+.tv:after{content:"ZAKVISION  •  COLOR CRT";position:absolute;bottom:10px;left:0;right:0;text-align:center;color:#b99acb;font:9px monospace;letter-spacing:.24em}
+.bezel{height:100%;width:100%;padding:clamp(8px,1.5vw,17px);background:linear-gradient(145deg,#0a0710,#1c1029);border:1px solid #8b69a4;border-radius:20px 20px 26px 26px;box-shadow:inset 0 0 22px #000;position:relative}
+.screen{height:100%;width:100%;position:relative;overflow:hidden;border-radius:48% / 7%;border:2px solid #48305c;background:radial-gradient(ellipse at center,#28163d,#0a0710 82%);box-shadow:inset 0 0 55px #000,inset 0 0 8px #d6aaff44;display:flex;align-items:center;justify-content:center;padding:5%;isolation:isolate}
+.screen:before{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background:repeating-linear-gradient(0deg,#ffffff08 0 1px,transparent 1px 4px),linear-gradient(90deg,#c47cff08,transparent 50%,#8efaff08);mix-blend-mode:screen}
+.screen:after{content:"";position:absolute;inset:0;z-index:6;pointer-events:none;background:radial-gradient(ellipse,transparent 48%,#0009 100%)}
+.panel{display:none;position:relative;z-index:2;width:min(100%,660px);max-height:100%;text-align:center;animation:flicker .35s ease-out}
+.panel .kicker{font:clamp(9px,1.2vw,12px) monospace;letter-spacing:.3em;color:var(--pink);margin-bottom:clamp(8px,2vh,18px)}
+.panel h1{font-size:clamp(30px,6vw,70px);line-height:.92;letter-spacing:-.07em;margin:0 0 13px;text-shadow:0 0 24px #b67cff66}
+.panel h1 span{color:var(--purple)}
+.panel p{font-size:clamp(12px,1.6vw,17px);line-height:1.55;color:#d7c6e5;margin:0 auto;max-width:560px}
+.panel .tiny{margin-top:18px;color:var(--lime);font:10px monospace;letter-spacing:.15em}
+.mini-grid{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+.mini{border:1px solid #76548f;background:#1d1230b8;border-radius:6px;padding:10px 14px;font:11px monospace;color:#edddff}
+#cd-home:checked~.room .panel-home,#cd-about:checked~.room .panel-about,#cd-quests:checked~.room .panel-quests,#cd-library:checked~.room .panel-library,#cd-links:checked~.room .panel-links{display:block}
+#cd-home:checked~.room label[for=cd-home],#cd-about:checked~.room label[for=cd-about],#cd-quests:checked~.room label[for=cd-quests],#cd-library:checked~.room label[for=cd-library],#cd-links:checked~.room label[for=cd-links]{transform:translateY(-22px) rotate(-5deg);border-color:var(--lime);box-shadow:0 0 22px #d9ff9d55,0 13px 25px #0009}
+.tv-controls{position:absolute;right:clamp(7px,1.6vw,18px);bottom:13px;display:flex;gap:7px;align-items:center}
+.led{width:5px;height:5px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime)}
+.knob{width:13px;height:13px;border-radius:50%;border:2px solid #a68ab7;background:#2a1b39}
+.disc-deck{width:min(82vw,920px);display:flex;justify-content:center;align-items:center;gap:clamp(5px,1.5vw,18px);margin-top:clamp(22px,4vh,42px);perspective:700px;position:relative}
+.disc-deck:before{content:"";position:absolute;left:3%;right:3%;bottom:-13px;height:17px;border-radius:50%;background:#0008;filter:blur(8px)}
+.disc{width:clamp(66px,10vw,112px);aspect-ratio:1;border-radius:50%;border:1px solid #c5a5e1;background:radial-gradient(circle at center,#160c22 0 9%,#8c5ab6 10% 12%,#27143b 13% 26%,#b18bd0 27% 28%,#51316e 29% 67%,#d9b7f0 68% 70%,#321c49 71%);display:flex;align-items:center;justify-content:center;position:relative;cursor:pointer;box-shadow:0 9px 14px #0009,inset 0 2px 9px #fff5;transition:transform .25s,border-color .25s;transform:rotateX(12deg)}
+.disc:before{content:"";position:absolute;inset:8%;border-radius:50%;border:1px dashed #f1dfff55}
+.disc span{width:62%;text-align:center;color:#f9eaff;font:clamp(7px,1vw,10px) monospace;letter-spacing:.05em;line-height:1.25;text-shadow:0 1px 4px #000}
+.disc:hover{transform:translateY(-10px) rotateX(12deg) rotateZ(-7deg);border-color:var(--lime)}
+.deck-label{position:absolute;bottom:-29px;left:0;right:0;text-align:center;color:#9c83b1;font:9px monospace;letter-spacing:.22em}
+.footer{position:absolute;bottom:2.2vh;left:4vw;right:4vw;display:flex;justify-content:space-between;color:#806a96;font:9px monospace;letter-spacing:.13em}
+a{color:var(--pink);text-decoration:none;border-bottom:1px solid #f4a6ee66}
+a:hover{color:var(--lime)}
+@keyframes flicker{0%{opacity:.3;transform:scale(.985)}100%{opacity:1;transform:scale(1)}}
+@media(max-width:650px){.room{justify-content:center;padding:7vh 3vw 7vh}.tv{width:94vw;height:48vh;min-height:270px;border-radius:22px 22px 28px 28px;padding:12px}.bezel{padding:8px}.screen{border-radius:46% / 6%}.disc-deck{width:96vw;gap:3px;margin-top:4vh}.disc{width:clamp(56px,17vw,82px)}.brand,.hint{top:2vh;font-size:8px}.footer{font-size:7px;bottom:1.4vh}.panel p{max-width:90%}.mini{padding:7px 9px;font-size:9px}}
+@media(max-height:620px) and (min-width:651px){.tv{height:54vh;min-height:250px}.disc-deck{margin-top:2vh}.room{padding-top:5vh}.footer{bottom:1vh}}
+</style>
+</head>
+<body>
+<input type="radio" name="disc" id="cd-home" checked>
+<input type="radio" name="disc" id="cd-about">
+<input type="radio" name="disc" id="cd-quests">
+<input type="radio" name="disc" id="cd-library">
+<input type="radio" name="disc" id="cd-links">
+<main class="room">
+<div class="brand"><b>Z/L</b> &nbsp; ZAK LORD <span style="opacity:.5">— PLAYER 001</span></div>
+<div class="hint">POV: YOUR ROOM<br>INSERT A DISC TO EXPLORE</div>
+<section class="tv" aria-label="Zak Lord television">
+<div class="bezel"><div class="screen">
+<article class="panel panel-home"><div class="kicker">★ WELCOME TO ZAKVISION ★</div><h1>HELLO,<br>I’M <span>ZAK.</span></h1><p>A developer, chess player, basketball player, and collector of beautiful distractions. A human trying to find the meaning of the game while still learning the controls.</p><div class="tiny">INSERT A DISC BELOW TO BEGIN</div></article>
+<article class="panel panel-about"><div class="kicker">DISC 01 / CHARACTER FILE</div><h1>THE PLAYER<br><span>BEHIND THE SCREEN.</span></h1><p>I build things with code, think in too many directions, and find stories in films, books, music, and ordinary life. Part curiosity, part chaos. Still under development.</p><div class="mini-grid"><span class="mini">DEVELOPER</span><span class="mini">CHESS PLAYER</span><span class="mini">FILM ENJOYER</span></div></article>
+<article class="panel panel-quests"><div class="kicker">DISC 02 / ACTIVE QUESTS</div><h1>IN THE<br><span>MAKING.</span></h1><p>Digital experiments. Little worlds. Creative projects. Linux, Rust, web development, chess, basketball, and a suspicious number of unfinished ideas.</p><div class="tiny">MAIN QUEST: MAKE SOMETHING THAT MATTERS</div></article>
+<article class="panel panel-library"><div class="kicker">DISC 03 / THE ARCHIVE</div><h1>READING<br><span>ROOM.</span></h1><p>The shelves are being arranged. Philosophy, fiction, comics, films, notes, and other things that make the world feel a little stranger.</p><div class="tiny">LOCKED & UNDER CONSTRUCTION</div></article>
+<article class="panel panel-links"><div class="kicker">DISC 04 / OUTSIDE SIGNAL</div><h1>FIND ME<br><span>ELSEWHERE.</span></h1><div class="mini-grid"><span class="mini"><a href="https://github.com/zhakx16" target="_blank" rel="noreferrer">GITHUB ↗</a></span><span class="mini"><a href="https://open.spotify.com/user/31lxj7la6lrcjqymdm2g3teqzi4a" target="_blank" rel="noreferrer">SPOTIFY ↗</a></span><span class="mini"><a href="https://linktr.ee/zaklord" target="_blank" rel="noreferrer">LINKTREE ↗</a></span><span class="mini"><a href="https://passportdex.com/zakk" target="_blank" rel="noreferrer">PASSPORTDEX ↗</a></span><span class="mini"><a href="https://instagram.com/elf_zak" target="_blank" rel="noreferrer">INSTAGRAM ↗</a></span></div><div class="tiny">THANKS FOR TUNING IN</div></article>
+</div></div><div class="tv-controls"><i class="led"></i><i class="knob"></i><i class="knob"></i></div></section>
+<nav class="disc-deck" aria-label="Choose a content disc">
+<label class="disc" for="cd-home" title="Home"><span>00<br>START</span></label>
+<label class="disc" for="cd-about" title="About"><span>01<br>ABOUT</span></label>
+<label class="disc" for="cd-quests" title="Quests"><span>02<br>QUESTS</span></label>
+<label class="disc" for="cd-library" title="Library"><span>03<br>LIBRARY</span></label>
+<label class="disc" for="cd-links" title="Links"><span>04<br>LINKS</span></label>
+<div class="deck-label">SELECT A CD • CLICK TO INSERT INTO CONSOLE</div>
+</nav>
+<div class="footer"><span>© 2026 ZAK LORD</span><span>NO SCROLL. JUST CHANNELS.</span><span>END OF TRANSMISSION</span></div>
+</main>
+</body></html>
