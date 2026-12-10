@@ -52,8 +52,13 @@ npx vercel dev
 # open the local URL Vercel prints
 ```
 
-> Note: there is deliberately no `index.html` — the shell is served by
-> `api/index.py`, so plain static servers won't render the root page on their own.
+Or with any static server — `index.html` is the same shell `api/index.py`
+serves (it only loads `app.js`):
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
 
 ## Deploy
 
